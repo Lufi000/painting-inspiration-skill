@@ -1,0 +1,6 @@
+interface:
+  display_name: "绘画灵感助手"
+  short_description: "生成可直接开画的主题构图配色与系列练习"
+  default_prompt: "Use $painting-inspiration to turn my mood, style, or subject into paintable visual ideas."
+policy:
+  allow_implicit_invocation: true
